@@ -114,7 +114,7 @@ Sí, es posible crear carpetas a partir de un documento Excel en Power Automate.
       - **Acción**: "Crear carpeta"
         - **Ruta**: La ubicación en OneDrive o SharePoint donde deseas crear las carpetas
         - **Nombre de la carpeta**: Selecciona el valor de la columna del Excel que contiene el nombre de las carpetas
-
+```
 
 Para más información, puedes consultar los siguientes recursos en línea:
 - [Documentación oficial de Power Automate](https://docs.microsoft.com/es-es/power-automate/)
