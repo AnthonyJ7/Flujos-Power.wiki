@@ -119,5 +119,10 @@ Sí, es posible crear carpetas a partir de un documento Excel en Power Automate.
 Para más información, puedes consultar los siguientes recursos en línea:
 - [Documentación oficial de Power Automate](https://docs.microsoft.com/es-es/power-automate/)
 - [Tutoriales y guías en la comunidad de Power Automate](https://powerusers.microsoft.com/t5/Power-Automate-Community/ct-p/MPACommunity)
+- [Info sobre uso de Excel](https://learn.microsoft.com/es-es/power-automate/flows-excel)
+
+[![Video en YouTube](https://img.youtube.com/vi/AL_2eygaYj0/0.jpg)](https://www.youtube.com/watch?v=AL_2eygaYj0)
+
+
 
 Espero que esto cumpla con tus expectativas y te sea de ayuda.
